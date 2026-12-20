@@ -19,7 +19,8 @@ Projeto desenvolvido como desafio prático da **DIO**, ministrado por **Felipe A
 
 ## 🖼️ Visualização do Dashboard
 
-![Dashboard de Vendas do Xbox](https://raw.githubusercontent.com/kauan-beep/-painel-vendas-xbox-excel/main/dashboard-xbox.png)
+![Dashboard de Vendas do Xbox](https://github.com/kauan-beep/-dashboard-vendas-xbox-excel/blob/d78225afb1b49b84ae792501310045198a2c3899/%E2%80%8Bdashboard-xbox.png?raw=true)
+
 
 ## 🛠️ Como Reproduzir
 1. Baixe o arquivo `dashboard_xbox_finalizado.xlsx`.
