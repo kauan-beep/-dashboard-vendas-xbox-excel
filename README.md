@@ -10,7 +10,7 @@ Projeto desenvolvido como desafio prático da **DIO**, ministrado por **Felipe A
 
 ## 📁 Estrutura do Repositório
 - `dashboard_xbox_finalizado.xlsx`: Arquivo Excel com o dashboard concluído e interativo.
-- `dashboard-parte-1.png` e `dashboard-parte-2.png`: Capturas de tela do dashboard finalizado.
+- `dashboard-xbox.png`: Captura de tela do dashboard finalizado.
 
 ## 📊 Principais Indicadores Visualizados
 - **Total Subscriptions EA Play Season Pass:** R$ 1.350,00
@@ -19,9 +19,7 @@ Projeto desenvolvido como desafio prático da **DIO**, ministrado por **Felipe A
 
 ## 🖼️ Visualização do Dashboard
 
-![Dashboard de Vendas do Xbox - Parte 1](dashboard-parte-1.png)
-
-![Dashboard de Vendas do Xbox - Parte 2](dashboard-parte-2.png)
+![Dashboard de Vendas do Xbox](dashboard-xbox.png)
 
 ## 🛠️ Como Reproduzir
 1. Baixe o arquivo `dashboard_xbox_finalizado.xlsx`.
