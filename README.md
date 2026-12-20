@@ -17,8 +17,7 @@ Projeto desenvolvido como desafio prático da **DIO**, ministrado por **Felipe A
 - **Total Subscriptions Minecraft Season Pass:** R$ 1.800,00
 - **Total Subscriptions Xbox Game Pass:** Comparativo por status (`Yes`: R$ 747,00 | `No`: R$ 2.824,00)
 
-## 🖼️ Visualização do Dashboard
-![Dashboard de Vendas do Xbox - Parte 1](dashboard-parte-1.png)
+![Dashboard de Vendas do Xbox - Parte 1](./dashboard-parte-1.png)
 
 ![Dashboard de Vendas do Xbox - Parte 2](dashboard-parte-2.png)
 
