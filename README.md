@@ -21,7 +21,6 @@ Projeto desenvolvido como desafio prático da **DIO**, ministrado por **Felipe A
 
 ![Dashboard de Vendas do Xbox](https://raw.githubusercontent.com/kauan-beep/-painel-vendas-xbox-excel/main/dashboard-xbox.png)
 
-
 ## 🛠️ Como Reproduzir
 1. Baixe o arquivo `dashboard_xbox_finalizado.xlsx`.
 2. Abra no **Microsoft Excel (versão desktop recomendada)** para visualizar e interagir corretamente com os gráficos dinâmicos e as segmentações de dados.
